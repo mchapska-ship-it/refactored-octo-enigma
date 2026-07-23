@@ -7,8 +7,8 @@
 window.APP_CONFIG = {
   // Paste these two values from your Supabase project
   // (Project Settings → API). Both are safe to ship in a static site.
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: "",
+  SUPABASE_URL: "https://tsragugquuipddyygzqb.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_U52LSfg0uOUxZ3SfcJdpyA_25Uai_sv",
 
   // Shown at the top of the calendar.
   CALENDAR_NAME: "LA Girls — Who's in Town",

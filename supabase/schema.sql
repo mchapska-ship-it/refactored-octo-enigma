@@ -45,6 +45,13 @@ create index if not exists trips_group_idx    on public.trips (group_id);
 alter table public.members enable row level security;
 alter table public.trips   enable row level security;
 
+-- Table-level privileges. Newer Supabase API keys don't get these
+-- automatically, so grant them explicitly to the public (anon) role.
+-- Row-level security (the policies below) is what actually scopes access.
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on public.members to anon, authenticated;
+grant select, insert, update, delete on public.trips   to anon, authenticated;
+
 drop policy if exists "members read"   on public.members;
 drop policy if exists "members insert" on public.members;
 drop policy if exists "members update" on public.members;
