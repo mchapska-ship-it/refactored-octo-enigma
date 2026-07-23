@@ -1,0 +1,6 @@
+# Netlify configuration for the Weekend Availability Tracker.
+# This is a plain static site — no build step. Netlify just serves the
+# files from the repo root as-is.
+[build]
+  publish = "."
+  command = ""
