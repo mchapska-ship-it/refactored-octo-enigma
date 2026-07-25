@@ -95,6 +95,22 @@ specific link with the specific people.
 Everything friendly to tweak lives in [`config.js`](config.js): the calendar
 name, tagline, home city, and the palette of avatar colors.
 
+## Bonus: a personal calendar (just for you)
+
+Alongside the shared friends tracker, this repo also ships a small **personal
+calendar** at [`personal-calendar.html`](personal-calendar.html) — open it in a
+browser and you're in. It's for tracking the big stuff worth seeing at a glance:
+
+- ✈️ **Personal travel**
+- 💼 **Work travel**
+- 🎉 **Social events in LA**
+
+…and deliberately not work calls or little day-to-day items. It's single-user
+and self-contained: events are saved in your browser's local storage, no backend
+or login. A month view with color-coded, multi-day trip spans plus an
+**Upcoming** list, quick add/edit, and type filters. Fully independent of the
+shared tracker above.
+
 ## Files
 
 | File | What it is |
@@ -105,6 +121,7 @@ name, tagline, home city, and the palette of avatar colors.
 | `store.js` | Data layer (Supabase **or** local demo, same interface) |
 | `app.js` | Calendar UI + interactions |
 | `supabase/schema.sql` | Database tables, security policies, realtime |
+| `personal-calendar.html` / `.css` / `.js` | Standalone personal calendar (travel + social), local-only |
 
 ## A note on privacy
 
